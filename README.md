@@ -58,7 +58,7 @@ const lilo = {
 
 ### 🧰 Tools & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=git,docker,nginx,linux,postman,arduino" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=git,docker,nginx,linux,postman,arduino,idea,vscode,visualstudio,pycharm,kubernetes" alt="tools" />
 </p>
 
 ---
