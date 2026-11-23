@@ -48,7 +48,7 @@ const lilo = {
 
 ### 🗄️ Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,mariadb,mongodb" alt="databases" />
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,sqlite,mongodb" alt="databases" />
 </p>
 
 ### 📱 Mobile & Desktop
