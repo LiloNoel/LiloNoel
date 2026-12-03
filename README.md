@@ -38,12 +38,12 @@ const lilo = {
 
 ### 🎨 Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,vue,tailwind" alt="frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind" alt="frontend" />
 </p>
 
 ### ⚙️ Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,symfony,python,django,java,spring,dotnet" alt="backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,symfony,python,django,java,spring" alt="backend" />
 </p>
 
 ### 🗄️ Databases
