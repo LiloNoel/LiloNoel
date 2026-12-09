@@ -43,7 +43,7 @@ const lilo = {
 
 ### ⚙️ Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,symfony,python,django,java,spring" alt="backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,symfony,python,django,java,spring,quarkus" alt="backend" />
 </p>
 
 ### 🗄️ Databases
@@ -58,7 +58,7 @@ const lilo = {
 
 ### 🧰 Tools & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=git,docker,nginx,linux,postman,arduino,idea,vscode,visualstudio,pycharm" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,nginx,linux,postman,arduino,idea,vscode,visualstudio,pycharm,githubactions,jenkins" alt="tools" />
 </p>
 
 ---
