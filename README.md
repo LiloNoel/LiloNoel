@@ -23,7 +23,7 @@
 ```ts
 const lilo = {
   name: "Lilo NOEL",
-  role: "Full Stack Developer",
+  role: "Software Engineer Apprentice @ Decathlon Digital",
   currentlyLearning: ["Frameworks", "Fullstack Dev", "DevOps strategies"],
   reachMe: "lilo.noel44@gmail.com",
 };
