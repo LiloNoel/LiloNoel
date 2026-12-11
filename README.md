@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:7b2ff7&height=220&section=header&text=Lilo%20NOEL&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=22&descAlignY=58&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:7b2ff7&height=220&section=header&text=Lilo%20NOEL&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20Apprentice&descSize=22&descAlignY=58&animation=fadeIn" alt="header" />
 
 <!-- Typing animation -->
 <p align="center">
