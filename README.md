@@ -34,7 +34,7 @@ const lilo = {
 
 ---
 
-## 🛠️ Tech stack
+## 🛠️ Tech stack (known and actually learning)
 
 ### 🎨 Frontend
 <p>
